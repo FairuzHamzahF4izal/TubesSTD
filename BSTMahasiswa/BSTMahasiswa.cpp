@@ -31,14 +31,12 @@ Node* search(Node* root, int nim) {
     return search(root->right, nim);
 }
 
-// Cari node minimum
 Node* findMin(Node* root) {
     while (root && root->left != NULL)
         root = root->left;
     return root;
 }
 
-// Delete BST
 Node* deleteNode(Node* root, int nim) {
     if (root == NULL) return root;
 
@@ -123,3 +121,4 @@ int countLeaf(Node* root) {
         return 1;
     return countLeaf(root->left) + countLeaf(root->right);
 }
+
